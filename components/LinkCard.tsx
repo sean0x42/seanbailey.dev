@@ -1,10 +1,10 @@
 import type { FC, ReactNode } from "react";
 import NextLink from "next/link";
 import { Copy, Heading } from "@sean0x42/koi/prose";
+import { Stack } from "@sean0x42/koi/layout";
 
 import { ArrowNarrowRightIcon } from "./icons/ArrowNarrowRight";
 import { Card } from "./Card";
-import { Stack } from "./layout";
 
 export interface LinkCardProps {
   className?: string;
